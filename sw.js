@@ -1,5 +1,5 @@
 /* GeStock Pro — Service Worker PWA (Network-First, sans jamais cacher les API ni Supabase) */
-const CACHE_NAME = 'boutique-issa-1-shell-v3';
+const CACHE_NAME = 'boutique-issa-1-shell-v4';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
